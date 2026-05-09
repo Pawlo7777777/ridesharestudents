@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "651980542317",
+    "firebase_url": "https://ridesharestudents-default-rtdb.firebaseio.com",
+    "project_id": "ridesharestudents",
+    "storage_bucket": "ridesharestudents.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651980542317:android:4b7f208a783ed9f087ca64",
+        "android_client_info": {
+          "package_name": "com.rideshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5hIry6UYUnhToZF5beIF5IVGPmskjw4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651980542317:android:e12d8d439bd54f5d87ca64",
+        "android_client_info": {
+          "package_name": "com.ridesharestudents.app.ridesharestudents"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5hIry6UYUnhToZF5beIF5IVGPmskjw4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
